@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Pessler;Fritz;;;
+FN:Fritz Pessler
+TEL;TYPE=HOME;TYPE=pref;TYPE=VOICE:+49 162 4227143
+EMAIL;TYPE=WORK;TYPE=pref;TYPE=INTERNET:f.pessler@gmail.com
+X-SOCIALPROFILE;X-USER=friedrichpessler;TYPE=linkedin:https://www.linkedin.
+ com/in/friedrichpessler
+PRODID:-//Apple Inc.//iCloud Web Address Book 2544B20//EN
+REV:2025-11-26T13:07:26Z
+END:VCARD
